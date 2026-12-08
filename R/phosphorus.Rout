@@ -144,4 +144,4 @@ Degrees-of-freedom method: containment
 > 
 > proc.time()
    user  system elapsed 
-  1.583   0.081   1.658 
+  1.567   0.091   1.651 

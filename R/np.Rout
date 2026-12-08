@@ -517,4 +517,4 @@ pdf
 > 
 > proc.time()
    user  system elapsed 
-  2.099   0.091   2.183 
+  2.066   0.115   2.174 

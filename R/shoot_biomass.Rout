@@ -164,4 +164,4 @@ Confidence level used: 0.95
 > 
 > proc.time()
    user  system elapsed 
-  1.744   0.107   1.847 
+  1.749   0.099   1.841 
